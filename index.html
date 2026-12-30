@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#14213d"><meta name="description" content="COMM QUEST: permainan pembelajaran saluran komunikasi perniagaan.">
+  <title>COMM QUEST — Business Communication Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar"><a class="brand" href="#home" aria-label="COMM QUEST utama"><span class="brand-mark">CQ</span><span><b>COMM QUEST</b><small>BUSINESS COMMUNICATION ADVENTURE</small></span></a><nav class="top-nav"><button class="nav-link" data-view="map">Peta misi</button><button class="nav-link" data-view="leaderboard">Kedudukan</button><button class="teacher-link" data-view="teacher">Mod pensyarah <span>↗</span></button></nav><button class="mobile-menu" aria-label="Buka menu">☰</button></header>
+    <main id="screen" tabindex="-1"></main>
+    <footer><span>COMM QUEST <i>•</i> Belajar, berkomunikasi, berjaya.</span><span>Untuk sesi pembelajaran TVET</span></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal" class="modal"><div id="modal-content"></div></dialog>
+  <script src="game-data.js"></script><script src="api.js"></script><script src="app.js"></script>
+</body></html>
